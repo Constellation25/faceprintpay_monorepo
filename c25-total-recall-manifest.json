@@ -1,0 +1,15 @@
+{
+  "repo": "Constellation25/faceprintpay_monorepo",
+  "stack": [
+    ".md(1)",
+    ".html(1)"
+  ],
+  "what_it_does": "FacePrintPay Vertical Integrated Monorepo",
+  "file_count": 2,
+  "gh_pages_url": "https://constellation25.github.io/faceprintpay_monorepo/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/faceprintpay_monorepo/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/faceprintpay_monorepo/README.md"
+  ],
+  "synced_at": "2026-12-21T21:14:04.996023"
+}
